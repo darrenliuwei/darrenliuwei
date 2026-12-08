@@ -11,18 +11,17 @@
 <!--START_SECTION:waka-->
 
 ```rust
-From: 22 June 2021 - To: 05 December 2026
+From: 22 June 2021 - To: 06 December 2026
 
-Total Time: 837 hrs 33 mins
+Total Time: 837 hrs 40 mins
 
-JSX                        295 hrs 30 mins       >>>>>>>>>----------------   34.81 %
-JavaScript                 267 hrs 46 mins       >>>>>>>>-----------------   31.54 %
-TypeScript                 129 hrs 38 mins       >>>>---------------------   15.27 %
-Text                       53 hrs 3 mins         >>-----------------------   06.25 %
+JSX                        295 hrs 30 mins       >>>>>>>>>----------------   34.78 %
+JavaScript                 267 hrs 46 mins       >>>>>>>>-----------------   31.52 %
+TypeScript                 129 hrs 38 mins       >>>>---------------------   15.26 %
+Text                       53 hrs 5 mins         >>-----------------------   06.25 %
 Markdown                   16 hrs 4 mins         -------------------------   01.89 %
-LESS                       12 hrs 21 mins        -------------------------   01.46 %
-HTML                       11 hrs 29 mins        -------------------------   01.35 %
-Other                      11 hrs 23 mins        -------------------------   01.34 %
+LESS                       12 hrs 21 mins        -------------------------   01.45 %
+Other                      11 hrs 54 mins        -------------------------   01.40 %
 ```
 
 <!--END_SECTION:waka-->
