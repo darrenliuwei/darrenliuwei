@@ -68,4 +68,4 @@ Other                      12 hrs 20 mins        -------------------------   01.
 <a href="https://my.racknerd.com/aff.php?aff=16499"><img src="https://racknerd.com/banners/970x250.gif" alt="RackNerd Billboard Banner" width="100%" height="250"></a>
 
 ![菲律宾外教一对一网课](./online_class.png)
-<img width="1536" height="2752" alt="菲教网课" src="https://github.com/user-attachments/assets/396d8d14-a2dd-4b74-9dfa-34c41fe540ba" />
+<img width="1536" height="2752" alt="菲教网课" src="https://r2blogapi.sphard.com/common/%E8%8F%B2%E6%95%99%E7%BD%91%E8%AF%BE-new-%E5%8E%8B%E7%BC%A9.jpeg" />
